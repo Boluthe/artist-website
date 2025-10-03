@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "title": "Ethereal Dreams",
+    "medium": "Acrylic on Canvas",
+    "description": "A mesmerizing exploration of color and form, this piece captures the essence of dreams through flowing brushstrokes and vibrant hues.",
+    "price": "$1,200",
+    "image": "/artworks/ethereal-dreams.jpg",
+    "featured": true
+  },
+  {
+    "id": "2",
+    "title": "Urban Solitude",
+    "medium": "Oil on Canvas",
+    "description": "An intimate portrayal of city life, exploring the quiet moments found within the bustling urban landscape.",
+    "price": "$950",
+    "image": "/artworks/urban-solitude.jpg",
+    "featured": true
+  },
+  {
+    "id": "3",
+    "title": "Golden Hour",
+    "medium": "Mixed Media",
+    "description": "Capturing the magical light of sunset, this piece blends traditional and contemporary techniques to create a warm, inviting atmosphere.",
+    "price": "$1,500",
+    "image": "/artworks/golden-hour.jpg",
+    "featured": true
+  },
+  {
+    "id": "4",
+    "title": "Whispers of Nature",
+    "medium": "Watercolor",
+    "description": "A delicate study of natural forms, celebrating the subtle beauty found in organic shapes and gentle color transitions.",
+    "price": "$800",
+    "image": "/artworks/whispers-nature.jpg",
+    "featured": false
+  },
+  {
+    "id": "5",
+    "title": "Abstract Reflections",
+    "medium": "Acrylic on Canvas",
+    "description": "Bold geometric forms dance across the canvas, creating a dynamic interplay of light, shadow, and color.",
+    "price": "$1,100",
+    "image": "/artworks/abstract-reflections.jpg",
+    "featured": false
+  },
+  {
+    "id": "6",
+    "title": "Coastal Memories",
+    "medium": "Oil on Canvas",
+    "description": "Inspired by the timeless beauty of the coastline, this work evokes the serenity and power of the ocean.",
+    "price": "$1,350",
+    "image": "/artworks/coastal-memories.jpg",
+    "featured": false
+  }
+]
